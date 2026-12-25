@@ -246,7 +246,6 @@ database/
   scripts/             Read-only local database inspection
   README.md            Collection, index, and checkout documentation
 docs/                  Validation history, asset provenance, implementation plans
-.context/              Saved project context and local verification history
 PROJECT REVIEW/        Original project-review PDFs
 ```
 
