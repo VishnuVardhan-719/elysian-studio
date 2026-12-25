@@ -62,8 +62,8 @@ Run all npm commands from the repository root. There is one dependency installat
 ### 1. Clone and install
 
 ```sh
-git clone https://github.com/VishnuVardhan-719/ELAYISIAN-STUDIO__E-COMMERECE.git
-cd ELAYISIAN-STUDIO__E-COMMERECE
+git clone https://github.com/VishnuVardhan-719/elysian-studio.git
+cd elysian-studio
 npm ci --include=dev
 ```
 
